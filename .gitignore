@@ -1,0 +1,44 @@
+
+# Android Studio
+*.iml
+.idea/
+.kotlin/
+
+# Gradle
+.gradle/
+Gradle/
+**/.gradle/
+**/caches/
+
+# Build output
+build/
+**/build/
+**/outputs/
+.externalNativeBuild/
+.cxx/
+
+# Android SDK and emulator
+SDK/
+sdk/
+AVD/
+**/system-images/
+**/platforms/
+**/build-tools/
+
+# Android Studio configuration and user data
+AndroidStudio/
+AndroidUser/
+Projects/
+
+# Local machine configuration
+local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Captures
+captures/
+
+# Sensitive Firebase files
+serviceAccountKey.json

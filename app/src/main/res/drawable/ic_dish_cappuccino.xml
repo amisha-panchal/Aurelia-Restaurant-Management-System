@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+  <!-- Outer Saucer Plate Shadow -->
+  <path
+      android:pathData="M60,112 C88,112 110,91 110,63 C110,35 88,14 60,14 C32,14 10,35 10,63 C10,91 32,112 60,112 Z"
+      android:fillColor="#1F000000"/>
+  <!-- Outer Saucer Plate Base -->
+  <path
+      android:pathData="M60,110 C86,110 108,89 108,61 C108,33 86,12 60,12 C34,12 12,33 12,61 C12,89 34,110 60,110 Z"
+      android:fillColor="#FDFBFB"/>
+  <!-- Inner Saucer Ring -->
+  <path
+      android:pathData="M60,102 C82,102 99,84 99,61 C99,38 82,20 60,20 C38,20 21,38 21,61 C21,84 38,102 60,102 Z"
+      android:fillColor="#F0E8E8"/>
+  <!-- Coffee Cup Base -->
+  <path
+      android:pathData="M60,94 C77,94 91,80 91,61 C91,42 77,28 60,28 C43,28 29,42 29,61 C29,80 43,94 60,94 Z"
+      android:fillColor="#FFFFFF"/>
+  <!-- Coffee Liquid -->
+  <path
+      android:pathData="M60,90 C75,90 87,77 87,61 C87,45 75,32 60,32 C45,32 33,45 33,61 C33,77 45,90 60,90 Z"
+      android:fillColor="#5A2E17"/>
+  <!-- Foam Latte Art Center -->
+  <path
+      android:pathData="M60,84 C71,84 80,74 80,61 C80,48 71,38 60,38 C49,38 40,48 40,61 C40,74 49,84 60,84 Z"
+      android:fillColor="#D8AC8A"/>
+  <path
+      android:pathData="M60,78 C67,78 73,70 73,61 C73,52 67,44 60,44 C53,44 47,52 47,61 C47,70 53,78 60,78 Z"
+      android:fillColor="#FBF4EE"/>
+  <!-- Heart Latte Art -->
+  <path
+      android:pathData="M60,67 C56,60 50,56 54,52 C57,49 60,53 60,53 C60,53 63,49 66,52 C70,56 64,60 60,67 Z"
+      android:fillColor="#A26B4B"/>
+</vector>

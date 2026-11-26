@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+  <!-- Plate Shadow -->
+  <path
+      android:pathData="M60,112 C88,112 110,91 110,63 C110,35 88,14 60,14 C32,14 10,35 10,63 C10,91 32,112 60,112 Z"
+      android:fillColor="#1F000000"/>
+  <!-- White Plate -->
+  <path
+      android:pathData="M60,110 C86,110 108,89 108,61 C108,33 86,12 60,12 C34,12 12,33 12,61 C12,89 34,110 60,110 Z"
+      android:fillColor="#FFFFFF"/>
+  <!-- Pizza Crust -->
+  <path
+      android:pathData="M60,100 C80,100 96,83 96,61 C96,39 80,22 60,22 C40,22 24,39 24,61 C24,83 40,100 60,100 Z"
+      android:fillColor="#D98A3C"/>
+  <!-- Cheese Surface -->
+  <path
+      android:pathData="M60,93 C76,93 89,78 89,61 C89,44 76,29 60,29 C44,29 31,44 31,61 C31,78 44,93 60,93 Z"
+      android:fillColor="#FFC845"/>
+  <!-- Tomato Sauce Spots -->
+  <path
+      android:pathData="M48,45 C52,43 55,47 52,50 C48,53 45,48 48,45 Z"
+      android:fillColor="#C82818"/>
+  <path
+      android:pathData="M70,55 C74,53 78,57 74,60 C70,63 67,58 70,55 Z"
+      android:fillColor="#C82818"/>
+  <path
+      android:pathData="M52,72 C56,70 60,74 56,78 C52,81 48,76 52,72 Z"
+      android:fillColor="#C82818"/>
+  <!-- Basil Leaves -->
+  <path
+      android:pathData="M62,40 C66,38 68,42 65,45 C62,48 59,43 62,40 Z"
+      android:fillColor="#2D6B22"/>
+  <path
+      android:pathData="M40,62 C44,60 46,64 43,67 C40,70 37,65 40,62 Z"
+      android:fillColor="#2D6B22"/>
+  <path
+      android:pathData="M68,70 C72,68 74,72 71,75 C68,78 65,73 68,70 Z"
+      android:fillColor="#2D6B22"/>
+</vector>

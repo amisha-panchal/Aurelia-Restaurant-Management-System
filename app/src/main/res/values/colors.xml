@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFF9F7</color>
+    <color name="purple_500">#D8A0AA</color>
+    <color name="purple_700">#3D2630</color>
+
+    <color name="teal_200">#D8A0AA</color>
+    <color name="teal_700">#3D2630</color>
+
+    <color name="black">#3D2630</color>
+    <color name="white">#FFF9F7</color>
+
+    <color name="primary">#FFF9F7</color>
+    <color name="accent">#D8A0AA</color>
+    <color name="text_primary">#3D2630</color>
+    <color name="text_secondary">#88777C</color>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "182806648233",
+    "project_id": "aurelia-restaurant",
+    "storage_bucket": "aurelia-restaurant.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:182806648233:android:61ab812342b8b45be2e0b8",
+        "android_client_info": {
+          "package_name": "com.example.aurelia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrXmiiqpt9ha5wfk4NsUDHnyXs3Nqyjh0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
